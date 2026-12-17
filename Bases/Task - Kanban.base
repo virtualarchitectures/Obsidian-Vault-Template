@@ -1,0 +1,25 @@
+views:
+  - type: kanban
+    name: Kanban
+    filters:
+      and:
+        - file.folder == "Tasks"
+    groupBy:
+      property: stage
+      direction: ASC
+    order:
+      - file.name
+      - date due
+      - priority
+  - type: table
+    name: Priority
+    filters:
+      and:
+        - file.folder == "Tasks"
+    order:
+      - file.name
+      - stage
+      - priority
+      - date due
+      - tags
+    sort: []

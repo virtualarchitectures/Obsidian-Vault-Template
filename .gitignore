@@ -1,0 +1,29 @@
+# --- Obsidian: volatile per-device state ---
+# Layout of open panes; rewritten constantly and causes merge conflicts
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+# Graph view layout/zoom state
+.obsidian/graph.json
+# Caches
+.obsidian/cache/
+
+# --- Obsidian: plugins ---
+# Plugin code and settings ARE committed so the template works out of the box.
+# Plugins that store secrets (API keys, certificates) must never be committed:
+.obsidian/plugins/obsidian-local-rest-api/
+
+# --- Obsidian: trash ---
+.trash/
+
+# --- OS / editor files ---
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+.vscode/
+.idea/
+
+# --- Sync conflict copies ---
+*.sync-conflict-*
+*conflicted copy*

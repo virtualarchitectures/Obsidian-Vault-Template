@@ -1,0 +1,13 @@
+{
+  "types": {
+    "aliases": "aliases",
+    "cssclasses": "multitext",
+    "tags": "tags",
+    "date": "date",
+    "type": "text",
+    "date added": "date",
+    "date completed": "date",
+    "completed": "checkbox",
+    "due": "datetime"
+  }
+}

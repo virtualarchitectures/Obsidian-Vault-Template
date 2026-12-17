@@ -1,0 +1,6 @@
+# Auto detect text files and perform LF normalization
+* text=auto eol=lf
+
+# Bundled plugin code is minified; treat as generated and keep diffs quiet
+.obsidian/plugins/**/main.js   -diff linguist-generated
+.obsidian/plugins/**/styles.css -diff linguist-generated
