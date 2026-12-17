@@ -8,5 +8,8 @@ date completed:
 completed: false
 tags:
 ---
-# Details
+# {{Title}}
+
+## Details
+
 TBC
