@@ -3,5 +3,7 @@
   "newLinkFormat": "shortest",
   "showUnsupportedFiles": false,
   "attachmentFolderPath": "Attachments",
-  "alwaysUpdateLinks": true
+  "alwaysUpdateLinks": true,
+  "newFileLocation": "folder",
+  "newFileFolderPath": "Docs"
 }
