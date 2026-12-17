@@ -1,6 +1,6 @@
 # Obsidian Vault Template
 
-A ready-to-use [Obsidian](https://obsidian.md) vault with a sensible folder structure, a daily note template, Bases support and a Git-friendly `.gitignore`. It is based on two working vaults (a course-notes vault and a research/blogging vault).
+A ready-to-use [Obsidian](https://obsidian.md) vault with a sensible folder structure, a daily note template, task management with a Kanban board, Bases support and a Git-friendly `.gitignore`. It is based on two working vaults (a course-notes vault and a research/blogging vault).
 
 ## Quick start
 
@@ -17,12 +17,13 @@ No further setup is needed. If you want version control, run `git init` in the f
 | Folder         | Purpose                                                                                     |
 | -------------- | ------------------------------------------------------------------------------------------- |
 | `Attachments/` | Images, PDFs and other files pasted or dragged into notes (new attachments are saved here). |
-| `Bases/`       | Put your [Bases](https://help.obsidian.md/bases) database views here (empty by default).    |
+| `Bases/`       | [Bases](https://help.obsidian.md/bases) database views. Includes `Task - Kanban`.           |
 | `Canvas/`      | New canvases are created here.                                                              |
 | `Clippings/`   | Landing folder for the Obsidian Web Clipper.                                                |
 | `Daily Notes/` | Daily notes, named `YYYY-MM-DD`, created from `Templates/Daily Note`.                       |
 | `Docs/`        | Your main notes (empty by default).                                                         |
-| `Templates/`   | Note templates. Only `Daily Note` is included.                                              |
+| `Tasks/`       | One note per task, created from `Templates/Task`. Shown on the Kanban board.                |
+| `Templates/`   | Note templates. `Daily Note` and `Task` are included.                                       |
 
 ## Included plugins
 
@@ -43,7 +44,7 @@ Slash commands, Unique note creator, Random note, Slides, Audio recorder, Worksp
 - **Links:** wikilinks (`[[Note]]`) with shortest-path format; links update automatically when you rename or move a file.
 - **Attachments:** saved to `Attachments/`.
 - **Daily notes:** `Daily Notes/YYYY-MM-DD`, using the `Daily Note` template.
-- **Property types** (`.obsidian/types.json`): `date` and `type` have pre-set types alongside the built-in `aliases`, `cssclasses` and `tags`. Add your own here or from the Properties view.
+- **Property types** (`.obsidian/types.json`): `date`, `type`, `date added`, `date completed` and `completed` have pre-set types alongside the built-in `aliases`, `cssclasses` and `tags`. Add your own here or from the Properties view.
 
 ## Git and `.gitignore`
 
@@ -67,4 +68,5 @@ If you install other plugins that store credentials in `data.json`, add them to 
 
 - Add templates to `Templates/`; they are available through the Templates core plugin.
 - Create Bases in `Bases/` to build table views over your notes (filter on folder or properties).
+- The Kanban base filters on `file.folder == "Tasks"`. If you rename the `Tasks` folder, update the filters in both views of `Task - Kanban.base`.
 - Rename or add folders freely; if you rename `Attachments`, `Canvas`, `Daily Notes` or `Templates`, update the matching setting in Obsidian.
